@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zhomart Study</title>
+
+<style>
+body {
+  font-family: Arial;
+  background: #0f172a;
+  color: white;
+  text-align: center;
+}
+button {
+  padding: 15px;
+  margin: 10px;
+  width: 80%;
+  border-radius: 10px;
+  border: none;
+  background: #2563eb;
+  color: white;
+}
+.section {display:none;}
+</style>
+</head>
+
+<body>
+
+<h2>Zhomart Study</h2>
+<h3>Оразов Жомарт</h3>
+
+<button onclick="show('a')">📚 Шпаргалка</button>
+<button onclick="show('b')">✍️ Конспект</button>
+
+<div id="a" class="section">
+<p>v = s / t</p>
+</div>
+
+<div id="b" class="section">
+<textarea style="width:90%; height:100px;"></textarea>
+</div>
+
+<script>
+function show(x){
+document.querySelectorAll('.section').forEach(e=>e.style.display='none');
+document.getElementById(x).style.display='block';
+}
+</script>
+
+</body>
+</html>
